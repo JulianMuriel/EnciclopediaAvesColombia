@@ -1,0 +1,32 @@
+//
+//  Localizable.strings
+//  EnciclopediaAvesColombia
+//
+//  Created by Julián Muriel Ospina on 11/11/25.
+//
+
+/* Enciclopedia Aves Colombia – Localizable.strings */
+
+/* General */
+"especies_reconocidas_titulo"    = "Espécies reconhecidas pelo modelo";
+
+"sin_clasificaciones_texto"      = "Nenhuma classificação ainda";
+
+"descripcion_sin_clasificaciones"   = "Clasifica una foto de un ave para comenzar.";
+
+"boton_clasificar"               = "Classificar";
+
+/* Detail View */
+"sin_imagen_disponible"         = "Nenhuma imagem disponível";
+
+/* Navigation */
+"titulo_detectadas"             = "Espécies detectadas";
+
+"descripcion_cargando" = "Carregando descrição...";
+"descripcion_error" = "Não foi possível obter a descrição";
+"sin_imagen_disponible" = "Nenhuma imagem disponível";
+"buscar_especie" = "Buscar espécie";
+"titulo_favoritos" = "Favoritos";
+"boton_favoritos" = "Favoritos";
+"sin_favoritos" = "Nenhum favorito";
+"descripcion_sin_favoritos" = "Você ainda não adicionou nenhuma espécie aos favoritos.";
